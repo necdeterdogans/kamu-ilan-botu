@@ -1,0 +1,9 @@
+{
+  "duzey": "onlisans",
+  "puan": 70,
+  "sehirler": ["Ankara", "Eskişehir"],
+  "bolumler": ["Muhasebe ve Vergi Uygulamaları"],
+  "herhangiBolum": true,
+  "guvenlikKarti": false,
+  "isciAlimi": false
+}

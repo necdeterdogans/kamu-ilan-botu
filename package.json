@@ -1,0 +1,18 @@
+{
+  "name": "kamu-ilan-botu",
+  "version": "1.1.0",
+  "description": "Kamu personel ilanlarını KPSS profiline göre süzüp WhatsApp veya Telegram'dan haber veren kişisel bot",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.6" },
+  "scripts": {
+    "kur": "node --experimental-strip-types --disable-warning=ExperimentalWarning src/kur.ts",
+    "deneme": "node --experimental-strip-types --disable-warning=ExperimentalWarning src/main.ts --deneme",
+    "test-mesaj": "node --experimental-strip-types --disable-warning=ExperimentalWarning src/main.ts --test-mesaj",
+    "start": "node --experimental-strip-types --disable-warning=ExperimentalWarning src/main.ts",
+    "zamanla": "node --experimental-strip-types --disable-warning=ExperimentalWarning src/zamanla.ts",
+    "zamanla:kaldir": "node --experimental-strip-types --disable-warning=ExperimentalWarning src/zamanla.ts --kaldir",
+    "test": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test test/*.test.ts"
+  }
+}
